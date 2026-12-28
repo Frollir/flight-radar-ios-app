@@ -1,0 +1,19 @@
+# Build output
+build/
+*.ipa
+*.zip
+
+# Secrets and signing
+.env*
+*.p12
+*.mobileprovision
+*.cer
+*.key
+*.pem
+
+# Tools
+.DS_Store
+DerivedData/
+.build/
+xcuserdata/
+__pycache__/
